@@ -1,8 +1,9 @@
 # `map_storage` XSLT notes
 
 ## Creating local identifiers for properties and property implementations in `prop_set` instances
-- `prop_set` instances incorporate local identifiers for properties and for property implementations. A property implementation can be defined here as a set of options selected for use of the given property in a particular metadata-creation platform such as Sinopia.
-- These local identifiers may be important to ouput accurate information to human- and machine-readable metadata application profiles over time, so they should be expected to be reasonably stable.
+- `prop_set` instances incorporate local identifiers for properties and for property implementations
+- A property implementation can be defined here as a set of options selected for use of the given property in a particular metadata-creation platform such as Sinopia
+- These local identifiers may be important to ouput accurate information to human- and machine-readable metadata application profiles over time, so they should be expected to be reasonably stable
 
 ### `@localid_prop` values
 - Attribute value templates are used to construct a local identifier for each property which is "stored" in a given `prop_set` instance
