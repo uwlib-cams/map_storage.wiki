@@ -17,19 +17,6 @@ localid_prop="{concat('uwmaps_', $get_set/uwmaps:set_name,
     translate(substring-after(@rdf:about, 'http://rdaregistry.info/Elements/'), '/', '_'),
     '_prop_', generate-id())}"
 ```
-#### Dublin Core Terms
-```
-localid_prop="{concat('uwmaps_', $get_set/uwmaps:set_name, '_',
-    substring-after(@rdf:about, 'http://purl.org/dc/terms/'),
-    '_prop_', generate-id())}"
-```
-#### PROV-O OWL Object Properties
-```
-localid_prop="{concat('uwmaps_', $get_set/uwmaps:set_name, '_',
-    substring-after(@rdf:about, 'http://www.w3.org/ns/prov#'),
-    '_prop_', generate-id())}"
-```
-
 ### `@localid_implementation_set` values in `prop_set` instances
 - Local identifiers for implementation sets build on those assigned for properties
 ```
