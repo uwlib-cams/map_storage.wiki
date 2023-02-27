@@ -1,15 +1,15 @@
 # updating prop_sets
 
 ## storing current local properties in memory
-- `update_prop_sets.py` first retrieves the current prop_set XML files from the local map_storage repository
+- `update_prop_sets.py` first retrieves the current prop_set XML files from the local `map_storage` repository
 - These file names are stored as keys in a dictionary with empty arrays as values
 - each property is stored in memory as an object and placed in their file's array within the dictionary
 
-###`prop_storage.py`
+### `prop_storage.py`
 - `prop_storage.py` is a Python class created to store properties in memory while `update_prop_sets.py is running`
 - each Prop object stores the entire property as a string in the `prop_string ` variable, as well as the property id, iri, label, domain, and the implementation_set as strings in separate variables
 
-###`store_props.py`
+### `store_props.py`
 - this module contains the function `store_props()` which will create Prop objects for each prop_set file when passed a dictionary of prop_set files
 - uses Python's ElementTree libary to traverse through a prop_set file
 - stores the Prop object in the prop_set file's array
