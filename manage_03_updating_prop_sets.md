@@ -16,10 +16,13 @@ This module:
 - stores the Prop object in the prop_set file's array
 
 ## running XSLT transformation
-Once the local properties have all been stored in memory, `001_01_build_update.xsl` is run using Saxon XSLT processor
-- INSERT DETAILS ON WHAT XSL FILE DOES
-
-- a second dictionary stores the newly updated properties
+Once the local properties have all been stored in memory, `001_01_build_update.xsl` is run using the Saxon XSLT processor
+- `001_01_build_update.xsl` and `001_02_source_templates.xsl` retrieve information from descriptions of RDA canonical properties published as RDF/XML on GitHub (see RDARegistry/[RDA-Vocabularies](https://github.com/RDARegistry/RDA-Vocabularies)) and from the [University of Washington Libraries RDA Application Profile Extension](https://doi.org/10.6069/uwlib.55.d.4) and assemble `prop_set` instances using this information
+- The division of instance files follows the organization of RDF/XML files describing canonical RDA/RDF properties at RDA-Vocabularies (properties with domain Agent, with domain Expression, and so on for each RDA Entity), with one additional `prop_set` instance for the UW Extension properties.
+- `prop_set` instances output by the stylesheets include minimal property descriptions, reproduced from each data source; they do not include any information for implementing properties in Sinopia resource templates.
+- The stylesheets do not retrieve deprecated properties or property information.
+- For more information on `prop_set` structure and use, see the [sinopia_maps wiki](https://github.com/uwlib-cams/sinopia_maps/wiki).
+- A second dictionary stores property information from these new `prop_set` instances 
 
 ## adding implementation sets to updated prop_sets
 
@@ -29,10 +32,10 @@ Once the local properties have all been stored in memory, `001_01_build_update.x
 ### adding implementation_sets for existing properties
 For each file that exists in both the original property dictionary (`file_dict`) and the updated property dictionary (`new_file_dict`), if a property had an implementation_set before the update, this implementation_set is added back into the now updated prop_set XML file.
 - the `match_props()` function matches properties in the dictionaries using the prop_iri and if the original property included an implementation_set, `add_implementation_set()` is run
-- `add_implementation_set()` uses Python's ElementTree library to insert the implementation set into the correct property and update the prop_set XML file
+- `add_implementation_set()` uses Python's ElementTree library to insert the implementation set as a child element of the correct property and update the prop_set XML file
 
 ### adding implementation_sets for deprecated properties
-If a property in the original file does not exist in the updated file, this property is deprecated. If the deprecated property contained an implementation set, it is currently being used in a resource template, and needs to be added to the current prop_set XML file
+If a property from the previous `prop_set` does not exist in the updated file, this property has been deprecated. If the deprecated property contained an implementation set, it is currently being used in a resource template, and needs to be added to the current prop_set XML file.
 
 For each file:
 - the `compare_props()` function locates all of the deprecated properties from the file and returns them as an array
