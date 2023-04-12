@@ -25,7 +25,7 @@ Memory used: 11Mb
 ```
 
 ### Running the script
-&#x1F6A7;&#x1F6A7;&#x1F6A7;
+
 Run the script from the map_storage top-level folder
 ```
 $ python3 py/update_prop_sets.py
@@ -75,4 +75,4 @@ For each file:
 
 ### XML formatting
 
-After updates, the XML files are properly formatted using Python's [regular expressions](https://docs.python.org/3/library/re.html) library to adjust indentation and spacing. 
+After updates, the XML files are properly formatted using Python's [regular expressions](https://docs.python.org/3/library/re.html) library to adjust indentation and spacing.
