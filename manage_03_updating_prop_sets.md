@@ -1,6 +1,6 @@
 # Updating prop_sets
 
-## This is done with [update_prop_sets.py](https://github.com/uwlib-cams/map_storage/blob/main/py/update_prop_sets.py)
+## This is done with [update_prop_sets.py](https://github.com/uwlib-cams/map_storage/main/py/update_prop_sets.py)
 This script:
 - Uses XSLT to retrieve RDA property updates
 - Updates local prop_sets in [map_storage](https://github.com/uwlib-cams/map_storage) while maintaining implementation sets
@@ -32,23 +32,23 @@ $ python3 py/update_prop_sets.py
 ```
 
 ## Storing current local properties in memory
-- `update_prop_sets.py` first retrieves the current prop_set XML files from the local `map_storage` repository
+- [update_prop_sets.py](https://github.com/uwlib-cams/map_storage/main/py/update_prop_sets.py) first retrieves the current prop_set XML files from the local `map_storage` repository
 - These file names are stored as keys in a dictionary with empty arrays as values
 - Each property is stored in memory as an object and placed in the corresponding file's array within the dictionary
 
-### `prop_storage.py`
+### [prop_storage.py](https://github.com/uwlib-cams/map_storage/main/py/prop_storage.py)
 - `prop_storage.py` is a Python class created to store properties in memory while `update_prop_sets.py` is running
 - Each Prop object stores the entire property as a string in the `prop_string` variable, as well as the property id, iri, label, domain, and the implementation_set as strings in separate variables
 
-### `store_props.py`
+### [store_props.py](https://github.com/uwlib-cams/map_storage/main/py/store_props.py)
 This module:
 - Contains the function `store_props()` which will create Prop objects for each prop_set file when passed a dictionary of prop_set files
 - Uses Python's ElementTree libary to traverse through a prop_set file
 - Stores the Prop object in the prop_set file's array
 
 ## Running XSLT transformation
-Once the local properties have all been stored in memory, `001_01_build_update.xsl` is run using the Saxon XSLT processor to create updated `prop_set` instances.
-- `001_01_build_update.xsl` and `001_02_source_templates.xsl` retrieve information from descriptions of RDA canonical properties published as RDF/XML on GitHub (see RDARegistry/[RDA-Vocabularies](https://github.com/RDARegistry/RDA-Vocabularies)) and from the [University of Washington Libraries RDA Application Profile Extension](https://doi.org/10.6069/uwlib.55.d.4) to assemble `prop_set` instances
+Once the local properties have all been stored in memory, [001_01_build_update.xsl](https://github.com/uwlib-cams/map_storage/xsl/001_01_build_update) is run using the Saxon XSLT processor to create updated `prop_set` instances.
+- [001_01_build_update.xsl](https://github.com/uwlib-cams/map_storage/xsl/001_01_build_update) and [001_02_source_templates.xsl](https://github.com/uwlib-cams/map_storage/xsl/001_02_source_templates) retrieve information from descriptions of RDA canonical properties published as RDF/XML on GitHub (see RDARegistry/[RDA-Vocabularies](https://github.com/RDARegistry/RDA-Vocabularies)) and from the [University of Washington Libraries RDA Application Profile Extension](https://doi.org/10.6069/uwlib.55.d.4) to assemble `prop_set` instances
 - `prop_set` instances output by the stylesheets include minimal property description reproduced from each data source; they do not include any information for implementing properties in Sinopia resource templates
 - The organization of these files follows the organization of RDF/XML files describing canonical RDA/RDF properties at RDA-Vocabularies (properties with domain Agent, with domain Expression, and so on for each RDA Entity), with one additional `prop_set` instance for the UW Extension properties
 - The stylesheets do not retrieve descriptions of deprecated properties
@@ -58,7 +58,7 @@ Once the local properties have all been stored in memory, `001_01_build_update.x
 
 ## Adding implementation sets to updated prop_sets
 
-### `add_props.py`
+### [add_props.py](https://github.com/uwlib-cams/map_storage/main/py/add_props.py)
 - This module contains the `add_implementation_set()` function and the `add_props()` function which are used to add all implementation sets back into updated prop_set XML files
 
 ### Adding implementation_sets for existing properties
