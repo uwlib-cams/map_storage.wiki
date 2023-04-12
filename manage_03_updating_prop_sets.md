@@ -37,8 +37,8 @@ $ python3 py/update_prop_sets.py
 - Each property is stored in memory as an object and placed in the corresponding file's array within the dictionary
 
 ### [prop_storage.py](https://github.com/uwlib-cams/map_storage/blob/main/py/prop_storage.py)
-- `prop_storage.py` is a Python class created to store properties in memory while `update_prop_sets.py` is running
-- Each Prop object stores the entire property as a string in the `prop_string` variable, as well as the property id, iri, label, domain, and the implementation_set as strings in separate variables
+- `Prop` is a Python class created to store properties in memory while `update_prop_sets.py` is running
+- Each `Prop` object stores the entire property as a string in the `prop_string` variable, as well as the property id, iri, label, domain, and the implementation_set as strings in separate variables
 
 ### [store_props.py](https://github.com/uwlib-cams/map_storage/blob/main/py/store_props.py)
 This module:
@@ -47,8 +47,8 @@ This module:
 - Stores the Prop object in the prop_set file's array
 
 ## Running XSLT transformation
-Once the local properties have all been stored in memory, [001_01_build_update.xsl](https://github.com/uwlib-cams/map_storage/xsl/001_01_build_update) is run using the Saxon XSLT processor to create updated `prop_set` instances.
-- [001_01_build_update.xsl](https://github.com/uwlib-cams/map_storage/xsl/001_01_build_update) and [001_02_source_templates.xsl](https://github.com/uwlib-cams/map_storage/xsl/001_02_source_templates) retrieve information from descriptions of RDA canonical properties published as RDF/XML on GitHub (see RDARegistry/[RDA-Vocabularies](https://github.com/RDARegistry/RDA-Vocabularies)) and from the [University of Washington Libraries RDA Application Profile Extension](https://doi.org/10.6069/uwlib.55.d.4) to assemble `prop_set` instances
+Once the local properties have all been stored in memory, [001_01_build_update.xsl](https://github.com/uwlib-cams/map_storage/blob/main/xsl/001_01_build_update) is run using the Saxon XSLT processor to create updated `prop_set` instances.
+- [001_01_build_update.xsl](https://github.com/uwlib-cams/map_storage/blob/main/xsl/001_01_build_update) and [001_02_source_templates.xsl](https://github.com/uwlib-cams/map_storage/blob/main/xsl/001_02_source_templates) retrieve information from descriptions of RDA canonical properties published as RDF/XML on GitHub (see RDARegistry/[RDA-Vocabularies](https://github.com/RDARegistry/RDA-Vocabularies)) and from the [University of Washington Libraries RDA Application Profile Extension](https://doi.org/10.6069/uwlib.55.d.4) to assemble `prop_set` instances
 - `prop_set` instances output by the stylesheets include minimal property description reproduced from each data source; they do not include any information for implementing properties in Sinopia resource templates
 - The organization of these files follows the organization of RDF/XML files describing canonical RDA/RDF properties at RDA-Vocabularies (properties with domain Agent, with domain Expression, and so on for each RDA Entity), with one additional `prop_set` instance for the UW Extension properties
 - The stylesheets do not retrieve descriptions of deprecated properties
