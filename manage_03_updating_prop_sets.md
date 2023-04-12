@@ -1,9 +1,40 @@
 # Updating prop_sets
 
+## This is done with [update_prop_sets.py](https://github.com/uwlib-cams/map_storage/blob/main/py/update_prop_sets.py)
+This script:
+- Uses XSLT to retrieve RDA property updates
+- Updates local prop_sets in [map_storage](https://github.com/uwlib-cams/map_storage) while maintaining implementation sets
+
+### Requirements
+- Java
+  - `$ sudo apt install openjdk-11-jre-headless`
+- [Saxon](https://urldefense.com/v3/__https://sourceforge.net/projects/saxon/files/__;!!K-Hz7m0Vt54!hNV4NO-ubtIv9Td5e7MCCwuY_LqHZ0BbYe_KJHUm4MPNqhiBPM0ZUvLd3UeDvx_ExGbxWaARvi9yOd4$)
+  - For further documentation: [Getting started with SaxonJ](https://www.saxonica.com/html/documentation11/about/gettingstarted/gettingstartedjava.html)
+  - `Saxon-HE` > `11` > `Java` > `SaxonHE11.1J.zip`
+    - _Note: choose the highest version number of Saxon. SaxonJ-HE 11.1 was the highest version at time of writing._
+  - Create `saxon11` folder in WSL and extract `SaxonHE11.1J.zip` to folder
+    - e.g. `\\wsl$\Ubuntu\home\`[user]`\saxon11`
+  - Test: `$ java -cp ~/saxon11/saxon-he-11.1.jar net.sf.saxon.Query -t -qs:"current-date()"` and confirm output as follows:
+```
+SaxonJ-HE 11.1 from Saxonica
+Java version 11.0.16
+Analyzing query from {current-date()}
+Analysis time: 201.4221 milliseconds
+<?xml version="1.0" encoding="UTF-8"?>2022-09-13-07:00Execution time: 31.4952ms
+Memory used: 11Mb
+```
+
+### Running the script
+&#x1F6A7;&#x1F6A7;&#x1F6A7;
+Run the script from the map_storage top-level folder
+```
+$ python3 py/update_prop_sets.py
+```
+
 ## Storing current local properties in memory
 - `update_prop_sets.py` first retrieves the current prop_set XML files from the local `map_storage` repository
 - These file names are stored as keys in a dictionary with empty arrays as values
-- Each property is stored in memory as an object and placed in their file's array within the dictionary
+- Each property is stored in memory as an object and placed in the corresponding file's array within the dictionary
 
 ### `prop_storage.py`
 - `prop_storage.py` is a Python class created to store properties in memory while `update_prop_sets.py` is running
@@ -21,7 +52,7 @@ Once the local properties have all been stored in memory, `001_01_build_update.x
 - `prop_set` instances output by the stylesheets include minimal property description reproduced from each data source; they do not include any information for implementing properties in Sinopia resource templates
 - The organization of these files follows the organization of RDF/XML files describing canonical RDA/RDF properties at RDA-Vocabularies (properties with domain Agent, with domain Expression, and so on for each RDA Entity), with one additional `prop_set` instance for the UW Extension properties
 - The stylesheets do not retrieve descriptions of deprecated properties
-- A second dictionary stores property information from these new `prop_set` instances 
+- A second dictionary stores property information from these new `prop_set` instances
 
 \**For more information on `prop_set` structure and use, see the [sinopia_maps wiki](https://github.com/uwlib-cams/sinopia_maps/wiki)*
 
@@ -41,3 +72,7 @@ If a property from the previous `prop_set` does not exist in the updated file, t
 For each file:
 - The `compare_props()` function locates all of the deprecated properties from the file and returns them as an array
 - The `add_props()` function uses Python's ElementTree library and inserts the deprecated property into the XML file, marking the property as deprecated
+
+### XML formatting
+
+After updates, the XML files are properly formatted using Python's [regular expressions](https://docs.python.org/3/library/re.html) library to adjust indentation and spacing. 
