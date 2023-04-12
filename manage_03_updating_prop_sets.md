@@ -62,15 +62,15 @@ Once the local properties have all been stored in memory, `001_01_build_update.x
 - This module contains the `add_implementation_set()` function and the `add_props()` function which are used to add all implementation sets back into updated prop_set XML files
 
 ### Adding implementation_sets for existing properties
-For each file that exists in both the original property dictionary (`file_dict`) and the updated property dictionary (`new_file_dict`), if a property had an implementation_set before the update, this implementation_set is added back into the updated prop_set.
+For each prop_set file, if a property exists in both the original prop_set and the updated prop_set and the property had an implementation_set before the update, this implementation_set is added back into the updated prop_set under the correct property.
 - The `match_props()` function matches properties in the dictionaries using the prop_iri and if the original property included an implementation_set, `add_implementation_set()` is run
 - `add_implementation_set()` uses Python's ElementTree library to insert the implementation set as a child element of the correct property and update the prop_set XML file
 
 ### Adding implementation_sets for deprecated properties
-If a property from the previous `prop_set` does not exist in the updated file, this property has been deprecated. If the deprecated property contained an implementation set, it is currently being used in a resource template, and needs to be added to the current prop_set XML file.
+If a property from the previous prop_set does not exist in the updated file, this property has been deprecated. If the deprecated property contained an implementation set, it is currently being used in a resource template, and needs to be added to the current prop_set XML file.
 
 For each file:
-- The `compare_props()` function locates all of the deprecated properties from the file and returns them as an array
+- The `compare_props()` function locates all of the deprecated properties from the file that contain implementation sets and returns these properties in an array
 - The `add_props()` function uses Python's ElementTree library and inserts the deprecated property into the XML file, marking the property as deprecated
 
 ### XML formatting
