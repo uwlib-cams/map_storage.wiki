@@ -5,6 +5,8 @@ This script:
 - Accepts an RT id as input
 - Iterates through each prop_set and removes implementation_set elements containing that id
 
+*Note: This script only deletes property templates from prop_set files. If you are trying to delete an RT completely, deleting RT serializations from sinopia_maps must be done manually. RTs can be deleted from Sinopia environments using [002_delete_loaded_RTs_resources.py](https://github.com/uwlib-cams/sinopia_maps/blob/main/py/002_delete_loaded_RTs_resources.py)*
+
 ### Requirements
 - lxml.etree
   - `sudo apt-get install python3-lxml`
