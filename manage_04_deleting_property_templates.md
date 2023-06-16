@@ -33,10 +33,10 @@ This function:
 - Is called if there is only one instance of each RT id element within the implementation_set
 - Determines if the implementation_set id elements match the given RT id
 - If it is a match and the implementation_set is the _only_ implementation_set within the sinopia element, the entire sinopia element is deleted
-- If it is a match but there are multiple implementation_set elements within this sinopia element, only the matching implementation_set is deleted
+- If it is a match but there are multiple implementation_set elements within this sinopia element, only the matching implementation_set is deleted, along with any specific guidance for this RT using the `check_guidance()` function
 
 ### `remove_multi_id()`
 This function:
 - Is called if there is more than one instance of any of the id elements within the implementation_set (institution, resource, format, and user)
 - Determines if the implementation_set id elements match the given RT id
-- If there is a match, removes the matching id element if there are multiple id elements of that type (e.g. if there are two resource elements, it will remove the resource element that matches the RT id)
+- If there is a match, removes the matching id element if there are multiple id elements of that type (e.g. if there are two resource elements, it will remove the resource element that matches the RT id) and any specific guiddance for this RT using the `check_guidance()` function
