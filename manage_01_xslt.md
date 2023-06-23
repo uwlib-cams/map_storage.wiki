@@ -9,7 +9,7 @@
 - A portion of the property IRI is also used here, and this varies among properties pulled from different sources (see `translate()` and `substring-after()` arguments in attribute value templates below)
 - This processing takes place in [the stylesheet for building `prop_set` instances](https://github.com/uwlib-cams/map_storage/blob/main/xsl/001_02_source_templates.xsl) from published sources including the RDA Registry ([via GitHub](https://github.com/RDARegistry)) and others
 
-#### `@localid_prop` - RDA Registry properties
+#### RDA Registry properties
 XPath:
 ```
 concat('uwmaps_', 
@@ -19,7 +19,7 @@ concat('uwmaps_',
 )
 ```
 *See [get_prop_sets.xml](https://github.com/uwlib-cams/map_storage/blob/main/xml/get_prop_sets.xml) for `$get_set/uwmaps:set_name`*
-#### `@localid_prop` - University of Washington Libraries RDA Application Profile Extension
+#### University of Washington Libraries RDA Application Profile Extension
 XPath:
 ```
 concat('uwmaps_', 
@@ -31,11 +31,11 @@ concat('uwmaps_',
 *See [get_prop_sets.xml](https://github.com/uwlib-cams/map_storage/blob/main/xml/get_prop_sets.xml) for `$get_set/uwmaps:set_name`*
 
 ### Local identifiers for property implementations - `@localid_implementation_set`
-#### `@localid_implementation_set` - RDA Registry and University of Washington Libraries RDA Application Profile Extension property implementations
+#### RDA Registry and University of Washington Libraries RDA Application Profile Extension property implementations
 XPath:
 ```
 concat(../../@localid_prop, 
     '_is_', 
-    generate-id())
+    generate-id()
+)
 ```
-
