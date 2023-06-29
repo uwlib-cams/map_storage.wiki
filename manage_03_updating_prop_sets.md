@@ -76,3 +76,5 @@ For each file:
 ### XML formatting
 
 After updates, the XML files are properly formatted using Python's [regular expressions](https://docs.python.org/3/library/re.html) library to adjust indentation and spacing.
+
+_NOTE: Python's xml.etree.ElementTree library does not have a simple way to parse comments from xml files. Currently, any comments that exist in prop_set files will not be conserved during updates._
