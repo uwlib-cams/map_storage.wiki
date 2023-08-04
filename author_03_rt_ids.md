@@ -113,7 +113,7 @@ Sinopia also allows for the addition of a remark on the resource template itself
 
 <a id="user-content-note" class="anchor" href="#note"/>
 
-**NOTE**: *Authoring a new template will require the addition of the new RT ID to  [sinopia_maps validation schemas](https://github.com/uwlib-cams/sinopia_maps/tree/main/xsd); to request this, submit an [issue request detailing the RT ID which will be used.](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=xsd&projects=&template=new-rt-id.yml&title=new+RT+ID+-+requesting+schema+updates).*
+**NOTE**: *Authoring a new template will require the addition of the new RT ID to  [sinopia_maps validation schemas](https://github.com/uwlib-cams/sinopia_maps/tree/main/xsd); to request this, submit an [issue request detailing the RT ID which will be used](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=xsd&projects=&template=new-rt-id.yml&title=new+RT+ID+-+requesting+schema+updates).*
 
 ## *NEXT*
 ... [find the property set or sets containing the properties you need](author_04_find_prop_set)
