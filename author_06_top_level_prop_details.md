@@ -53,7 +53,7 @@ The configuration information in the `sinopia` element tells `sinopia_map`'s tra
 ```
 <uwsinopia:form_order>[value]</uwsinopia:form_order>
 ```
-- Enter a form order value as a decimal [between 0.0 and 1.0](https://github.com/uwlib-cams/sinopia_maps/blob/main/xsd/uwsinopia.xsd#L90-L93)
+- Enter a form order value as a decimal between 0.0 and 1.0
 - Smaller numbers appear closer to the top of a resource template, larger numbers closer to the bottom
 - You may use as many decimal places as needed; this allows some granularity in ordering properties in an RT
 
@@ -102,7 +102,7 @@ OPTION 3: make all subproperties and the subproperties of those properties avail
 ### Enter a remark
 *`remark` values are optional*
 - Enter guidance text or other remark on the property template
-- Enter a language tag taken from the IANA subtag registry; for English use `en`, for other language tags see [notes](author_10_notes_and_more_info#language-tags)
+- Enter a language tag taken from the IANA subtag registry; for English use `en`, [for other language tags see notes](author_10_notes_and_more_info#language-tags)
 - Remarks can be viewed by template users in the Linked Data Editor  
 
 ```

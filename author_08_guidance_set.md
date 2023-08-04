@@ -54,7 +54,7 @@ Guidance information may be entered in a `guidance_set` element, which contains 
 ```
 
 ## `rt_id` attribute
-The `rt_id` attribute is required for most guidance_set child elements. Use either 'default' or a specific resource template ID here. When publishing guidance to HTML reference templates, guidance specific to each resource template will be presented for the property template in that resource template. If no RT-specific guidance is available, default guidance will be presented. If neither are available no guidance will appear in reference templates.
+The `rt_id` attribute is required for most guidance_set child elements. Use either 'default' or a specific resource template ID here in the format `UWSINOPIA:institution:resource:format`. When publishing guidance to HTML reference templates, guidance specific to each resource template will be presented for the property template in that resource template. If no RT-specific guidance is available, default guidance will be presented. If neither are available no guidance will appear in reference templates.
 
 ## `general` guidance
 _Requires an rt_id value_
@@ -166,3 +166,6 @@ _Requires an rt_id value_
 </uwsinopia:guidance_set>
 ```
 The `uwsinopia:examples` element and child `uwsinopia:p` elements may be used to provide examples of well-constructed values for the property template. No formatting is supported within the `uwsinopia:p` elements.
+
+## *NEXT*
+...[final steps to publish resource templates to Sinopia](author_09_final_steps)

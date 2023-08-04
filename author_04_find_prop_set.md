@@ -3,7 +3,7 @@
 In order to author a resource template, you'll need to identify a property set or sets (`prop_set` XML instances) containing the properties you wish to use in your resource template. To create a resource template, you'll find each property you want to use to describe the [given class of resource](author_03_rt_ids#resource) in a prop_set instance.
 This property set or sets will be the file(s) that you edit as you select properties you would like to appear in your resource template.
 
-For more on the design of property sets, see [below](#more-on-property-sets). To request that properties from additional vocabularies or ontologies be made available for output to Sinopia resource templates, submit an issue request [here](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=add+prop+set&template=add-prop-set.md&title=Requesting+additional+prop_set%28s%29).
+[For more on the design of property sets, see below](#more-on-property-sets). [To request that properties from additional vocabularies or ontologies be made available for output to Sinopia resource templates, submit an issue request here](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=add+prop+set&template=add-prop-set.md&title=Requesting+additional+prop_set%28s%29).
 
 ## Overview of prop_set instances
 > ℹ️ See this [overview of canonical RDA/RDF properties](https://uwlib-cams.github.io/map_storage/html/RDA_hierarchy.html)

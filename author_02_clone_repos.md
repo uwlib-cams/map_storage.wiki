@@ -5,7 +5,7 @@ You'll need to clone the uwlib-cams/[map_storage](https://github.com/uwlib-cams/
 
 Cloning a repository means creating a local copy of the repository files on your computer. You'll work in this local copy and then sync between the two locations.
 
-To clone a repository using Github Desktop, see [notes](author_10_notes_more_info#using-github-desktop).
+See [cloning a repository using Github Desktop](author_10_notes_more_info#using-github-desktop).
 
 ## GitHub details
 You'll need to sync your work with the secure remote repository in order to author RTs using this workflow.

@@ -14,8 +14,11 @@ Once the implementation sets are complete for each property you want in your res
 
 To be able to push files to the Github, you will need to be a [contributor on the repository](author_02_clone_repos#github-details).
 
-See [notes](author_10_notes_more_info#using-github-desktop) for details on pushing files using GitHub Desktop.
+[See notes for details on pushing files using GitHub Desktop](author_10_notes_more_info#using-github-desktop).
 
 ## Contact linked data team
 
-Once your edited files have been synced on Github, submit an [issue request](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=xml&template=upload-rt-to-sinopia.yml&title=new+RT+ready+to+upload).
+Once your edited files have been synced on Github, [submit an issue request](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=xml&template=upload-rt-to-sinopia.yml&title=new+RT+ready+to+upload).
+
+## *NEXT*
+...[Notes and additional information](author_10_notes_more_info)

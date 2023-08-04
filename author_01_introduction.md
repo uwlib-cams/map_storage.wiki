@@ -3,7 +3,7 @@
 ## Before beginning - GitHub
 Before you can author Sinopia resource templates using this workflow, you'll need to be added as a contributor to this repository
 
-*Contact [Benjamin Riesenberg](mailto:ries07@uw.edu) to be added as a contributor to the [map_storage](https://github.com/uwlib-cams/map_storage) repository.*
+*Contact [Benjamin Riesenberg](mailto:ries07@uw.edu) to be added as a contributor to the map_storage repository.*
 
 Installing and using [GitHub Desktop](https://desktop.github.com/) is recommended to make working with the repository simpler. For details on using GitHub Desktop, see [notes](author_10_notes_more_info#using-github-desktop).
 
@@ -17,13 +17,14 @@ For University of Washington Libraries employees:
 See [information on useful Oxygen XML Editor shortcuts](author_10_notes_more_info#using-oxygen-xml-editory).
 
 ## Steps in authoring a resource template
-1. Clone the map_storage repository - [details](author_02_clone_repos)
-2. Create or confirm an ID for the resource template (RT) - [details](author_03_rt_ids)
-3. Find/select properties in one or more `prop_set` instances - [details](author_04_find_prop_set)
-4. Fill out ID information - [details](author_05_adding_properties_to_RTs)
-5. Fill out other configuration information - [details](author_06_top_level_prop_details)
-6. Select a property template input type and provide needed information - [details](author_07_property_templates)
-7. Final steps to publish template to Sinopia - [details](author_09_final_steps)
+1. [Clone the map_storage repository](author_02_clone_repos)
+2. [Create or confirm an ID for the resource template (RT)](author_03_rt_ids)
+3. [Find/select properties in one or more `prop_set` instances](author_04_find_prop_set)
+4. [Fill out ID information](author_05_adding_properties_to_RTs)
+5. [Fill out other configuration information](author_06_top_level_prop_details)
+6. [Select a property template input type and provide needed information](author_07_property_templates)
+7. [Add any necessary guidance for property template](author_08_guidance_set)
+8. [Final steps to publish template to Sinopia](author_09_final_steps)
 
 See [notes and more help](author_10_notes_more_info) for authoring RTs
 
