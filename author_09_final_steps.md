@@ -18,7 +18,7 @@ To be able to push files to the Github, you will need to be a [contributor on th
 
 ## Contact linked data team
 
-Once your edited files have been synced on Github, [submit an issue request](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=xml&template=upload-rt-to-sinopia.yml&title=new+RT+ready+to+upload).
+Once your edited files have been synced on Github, [submit an issue request indicating your resource template is ready to be uploaded to the Sinopia platform](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=xml&projects=&template=upload-rt-to-sinopia.yml&title=new+RT+ready+to+upload).
 
 ## *NEXT*
 ...[Notes and additional information](author_10_notes_more_info)

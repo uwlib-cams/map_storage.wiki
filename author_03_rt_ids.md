@@ -20,7 +20,7 @@ UWSINOPIA:[institution]:[resource]:[format]:[user]
 ### Institution
 - The institution at which the resource template will be used
 - For templates created by University of Washington staff, use `WAU`
-- For templates created by staff at other institutions, [request that your new value for the RT ID > institution be added to options in the schema](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=xsd&template=new-rt-id.md&title=new+RT+ID+-+requesting+schema+updates).
+- For templates created by staff at other institutions, [request that your new value for the RT ID > institution be added to options in the schema](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=xsd&projects=&template=new-rt-id.yml&title=new+RT+ID+-+requesting+schema+updates).
 
 ### Resource
 - A label in English for the type of resource which the template may be used to describe
@@ -34,7 +34,7 @@ UWSINOPIA:[institution]:[resource]:[format]:[user]
   - `rdaWork`
   - `rdaExpression`
   - `rdaNomen`
-- For templates to describe resources other than one of the [RDA entities](https://www.rdaregistry.info/Elements/c/), [request that your new value for the RT ID > resource component be added to options in the schema](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=xsd&template=new-rt-id.md&title=new+RT+ID+-+requesting+schema+updates), ensuring that it is constructed as follows:
+- For templates to describe resources other than one of the [RDA entities](https://www.rdaregistry.info/Elements/c/), [request that your new value for the RT ID > resource component be added to options in the schema](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=xsd&projects=&template=new-rt-id.yml&title=new+RT+ID+-+requesting+schema+updates), ensuring that it is constructed as follows:
 ```
 [preferred ontology/vocabulary prefix - lowercase][rdfs:label (en) for class - capitalize]
 ```
@@ -44,13 +44,13 @@ UWSINOPIA:[institution]:[resource]:[format]:[user]
 - Examples include monographs (use `monograph`), maps, or electronic theses or dissertations
 - RT ID > format may also be used to identify `standalone` templates, which when used for description will result in the minting and assignment of a new Sinopia IRI, or `nested` templates, which when used for description will result in the creation of statements on a blank node inside the standalone template from which the nested template is referenced
 - In some cases, this information may not be applicable (use `na`)
-- When authoring a template for a format not yet covered in [sinopia_maps.xml](https://github.com/uwlib-cams/map_storage/blob/main/xml/sinopia_maps.xml), [request that your new value for the RT ID > format be added to options in the schema](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=xsd&template=new-rt-id.md&title=new+RT+ID+-+requesting+schema+updates).
+- When authoring a template for a format not yet covered in [sinopia_maps.xml](https://github.com/uwlib-cams/map_storage/blob/main/xml/sinopia_maps.xml), [request that your new value for the RT ID > format be added to options in the schema](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=xsd&projects=&template=new-rt-id.yml&title=new+RT+ID+-+requesting+schema+updates).
 
 ### User
 - The user or user group which will use the template
 - This may be a departmental or other organizational unit name
 - University of Washington Libraries Cataloging and Metadata Services staff, use `CAMS`
-- For templates authored by new users, [request](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=xsd&template=new-rt-id.md&title=new+RT+ID+-+requesting+schema+updates) that your new value for the RT ID > user be added to options in the schema
+- For templates authored by new users, [request that your new value for the RT ID > user be added to options in the schema](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=xsd&projects=&template=new-rt-id.yml&title=new+RT+ID+-+requesting+schema+updates).
 
 ## Adding the RT ID to sinopia_maps.xml
 
@@ -113,7 +113,7 @@ Sinopia also allows for the addition of a remark on the resource template itself
 
 <a id="user-content-note" class="anchor" href="#note"/>
 
-**NOTE**: *Authoring a new template will require the addition of the new RT ID to  [sinopia_maps validation schemas](https://github.com/uwlib-cams/sinopia_maps/tree/main/xsd); to request this, submit an [issue request detailing the RT ID which will be used.](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=xsd&template=new-rt-id.md&title=new+RT+ID+-+requesting+schema+updates).*
+**NOTE**: *Authoring a new template will require the addition of the new RT ID to  [sinopia_maps validation schemas](https://github.com/uwlib-cams/sinopia_maps/tree/main/xsd); to request this, submit an [issue request detailing the RT ID which will be used.](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=xsd&projects=&template=new-rt-id.yml&title=new+RT+ID+-+requesting+schema+updates).*
 
 ## *NEXT*
 ... [find the property set or sets containing the properties you need](author_04_find_prop_set)
