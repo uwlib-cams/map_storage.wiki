@@ -3,7 +3,7 @@
 ## This is done with [update_prop_sets.py](https://github.com/uwlib-cams/map_storage/blob/main/py/update_prop_sets.py)
 This script:
 - Uses XSLT to retrieve RDA property updates
-- Updates local prop_sets in [map_storage](https://github.com/uwlib-cams/map_storage) while maintaining the sinopia elements containing guidance and implementation sets
+- Updates local prop_sets in [map_storage](https://github.com/uwlib-cams/map_storage) while maintaining the `sinopia` elements containing guidance and implementation sets
 
 ### Requirements
 - [Python](https://www.python.org/downloads/) for Windows or WSL (recommend v3.8 or above)
@@ -61,7 +61,7 @@ Once the local properties have all been stored in memory, [001_01_build_update.x
 ## Adding implementation sets back into the updated prop_sets
 
 ### [add_props.py](https://github.com/uwlib-cams/map_storage/blob/main/py/add_props.py)
-- This module contains the `add_implementation_set()` function and the `add_props()` function which are used to add all implementation sets back into updated prop_set XML files.
+This module contains the `add_implementation_set()` function and the `add_props()` function which are used to add all implementation sets back into updated prop_set XML files.
 
 ### Adding implementation_sets for existing properties
 For each prop_set file, if a property exists in both the original prop_set and the updated prop_set and the property had an implementation_set before the update, this implementation_set is added back into the updated prop_set under the correct property (note: add_implementation_set() inserts the entire `sinopia` element back into the prop, including any guidance elements).
