@@ -8,8 +8,9 @@ This script:
 *Note: This script only deletes property templates from prop_set files. If you are trying to delete an RT completely, deleting RT serializations from sinopia_maps must be done manually. RTs can be deleted from Sinopia environments using [002_delete_loaded_RTs_resources.py](https://github.com/uwlib-cams/sinopia_maps/blob/main/py/002_delete_loaded_RTs_resources.py).*
 
 ### Requirements
-- lxml.etree
-  - `sudo apt-get install python3-lxml`
+- [Python](https://www.python.org/downloads/) for Windows or WSL (recommend v3.8 or above)
+- [`lxml.etree`](https://lxml.de/installation.html#installation)
+  - `$ pip3 install lxml`
 
 ### Running the script
 Run the script from the map_storage top-level folder
@@ -39,4 +40,4 @@ This function:
 This function:
 - Is called if there is more than one instance of any of the id elements within the implementation_set (institution, resource, format, and user)
 - Determines if the implementation_set id elements match the given RT id
-- If there is a match, removes the matching id element if there are multiple id elements of that type (e.g. if there are two resource elements, it will remove the resource element that matches the RT id) and any specific guiddance for this RT using the `check_guidance()` function
+- If there is a match, removes the matching id element if there are multiple id elements of that type (e.g. if there are two resource elements, it will remove the resource element that matches the RT id) and any specific guidance for this RT using the `check_guidance()` function
