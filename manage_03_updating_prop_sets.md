@@ -6,7 +6,7 @@ This script:
 - Updates local prop_sets in [map_storage](https://github.com/uwlib-cams/map_storage) while maintaining implementation sets
 
 ### Requirements
-- [python](https://www.python.org/downloads/) for Windows or WSL (recommend v3.8 or above)
+- [Python](https://www.python.org/downloads/) for Windows or WSL (recommend v3.8 or above)
 - [`lxml.etree`](https://lxml.de/installation.html#installation)
   - `$ pip3 install lxml`
 - Java
