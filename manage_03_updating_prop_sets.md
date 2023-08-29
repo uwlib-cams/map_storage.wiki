@@ -6,6 +6,9 @@ This script:
 - Updates local prop_sets in [map_storage](https://github.com/uwlib-cams/map_storage) while maintaining implementation sets
 
 ### Requirements
+- [python](https://www.python.org/downloads/) for Windows or WSL (recommend v3.8 or above)
+- [`lxml.etree`](https://lxml.de/installation.html#installation)
+  - `$ pip3 install lxml`
 - Java
   - `$ sudo apt install openjdk-11-jre-headless`
 - [Saxon](https://urldefense.com/v3/__https://sourceforge.net/projects/saxon/files/__;!!K-Hz7m0Vt54!hNV4NO-ubtIv9Td5e7MCCwuY_LqHZ0BbYe_KJHUm4MPNqhiBPM0ZUvLd3UeDvx_ExGbxWaARvi9yOd4$)
@@ -43,7 +46,7 @@ $ python3 py/update_prop_sets.py
 ### [store_props.py](https://github.com/uwlib-cams/map_storage/blob/main/py/store_props.py)
 This module:
 - Contains the function `store_props()` which will create Prop objects for each prop_set file when passed a dictionary of prop_set files
-- Uses Python's ElementTree libary to traverse through a prop_set file
+- Uses the lxml.etree libary to traverse through a prop_set file
 - Stores the Prop object in the prop_set file's array
 
 ## Running XSLT transformation
@@ -72,9 +75,6 @@ If a property from the previous prop_set does not exist in the updated file, thi
 For each file:
 - The `compare_props()` function locates all of the deprecated properties from the file that contain implementation sets and returns these properties in an array
 - The `add_props()` function uses Python's ElementTree library and inserts the deprecated property into the XML file, marking the property as deprecated
+ [regular expressions](https://docs.python.org/3/library/re.html) library to adjust indentation and spacing.
 
-### XML formatting
-
-After updates, the XML files are properly formatted using Python's [regular expressions](https://docs.python.org/3/library/re.html) library to adjust indentation and spacing.
-
-_NOTE: Python's xml.etree.ElementTree library does not have a simple way to parse comments from xml files. Currently, any comments that exist in prop_set files will not be conserved during updates._
+_NOTE: Currently, any comments that exist in prop_set files will not be conserved during updates._
