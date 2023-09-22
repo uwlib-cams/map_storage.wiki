@@ -15,6 +15,7 @@ This script:
 - Java
 
 ### Running the script
+*Running scripts with certain Python versions may require* `python` *in place of* `python3` *for some systems*  
 Run the script from the map_storage top-level folder
   ```
   $ python3 py/delete_pts.py
