@@ -5,25 +5,28 @@ This script:
 - Uses XSLT to retrieve RDA property updates
 - Updates local prop_sets in [map_storage](https://github.com/uwlib-cams/map_storage) while maintaining the `sinopia` elements containing guidance and implementation sets
 
-### Requirements
+### Dependencies
+
+*[Installing Python packages](https://packaging.python.org/en/latest/tutorials/installing-packages/) may require* `pip` *in place of* `pip3` *for some systems*  
 - [Python](https://www.python.org/downloads/) for Windows or WSL (recommend v3.8 or above)
 - [`lxml.etree`](https://lxml.de/installation.html#installation)
   - `$ pip3 install lxml`
 - Java
-  - `$ sudo apt install openjdk-11-jre-headless`
-- [Saxon](https://urldefense.com/v3/__https://sourceforge.net/projects/saxon/files/__;!!K-Hz7m0Vt54!hNV4NO-ubtIv9Td5e7MCCwuY_LqHZ0BbYe_KJHUm4MPNqhiBPM0ZUvLd3UeDvx_ExGbxWaARvi9yOd4$)
+  - Windows: [download Java](https://www.java.com/en/download/) and ensure PATH is set up correctly
+  - WSL: `$ sudo apt install openjdk-11-jre-headless`
+- Saxon processor from [Saxonica](https://www.saxonica.com/welcome/welcome.xml)
   - For further documentation: [Getting started with SaxonJ](https://www.saxonica.com/html/documentation11/about/gettingstarted/gettingstartedjava.html)
-  - `Saxon-HE` > `11` > `Java` > `SaxonHE11.5J.zip`
-    - _Note: choose the highest version number of Saxon. SaxonJ-HE 11.5 was the highest version at time of writing._
-  - Create `saxon11` folder in Windows or WSL and extract `SaxonHE11.5J.zip` to folder
-    - Take note of the full directory path to this `saxon11` folder
-  - Test: `$ java -cp {path_to_directory}/saxon11/saxon-he-11.1.jar net.sf.saxon.Query -t -qs:"current-date()"` and confirm output as follows:
+  - The free Saxon-HE (Home Edition) is available for download from GitHub - see Saxonica/[Saxon-HE](https://github.com/Saxonica/Saxon-HE/) > [releases](https://github.com/Saxonica/Saxon-HE/releases)
+  - The Saxon-HE repository README file provides information about current Saxon releases; we run sinopia_maps and map_storage stylesheets using version 11.5 or higher.
+- Create `saxon11` folder in Windows or WSL and extract `SaxonHE11.5J.zip` to folder
+  - Take note of the full directory path to this `saxon11` folder
+- Test: `$ java -cp {path_to_directory}/saxon-he-{saxon_version}.jar net.sf.saxon.Query -t -qs:"current-date()"` and confirm output appears similar to the following:
 ```
-SaxonJ-HE 11.1 from Saxonica
-Java version 11.0.16
+SaxonJ-HE 11.5 from Saxonica
+Java version 11.0.20.1
 Analyzing query from {current-date()}
-Analysis time: 201.4221 milliseconds
-<?xml version="1.0" encoding="UTF-8"?>2022-09-13-07:00Execution time: 31.4952ms
+Analysis time: 378.7204 milliseconds
+<?xml version="1.0" encoding="UTF-8"?>2023-09-20-07:00Execution time: 64.2685ms
 Memory used: 11Mb
 ```
 
