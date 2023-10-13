@@ -23,4 +23,4 @@
 - [Notes on removing all property templates of a specific resource template from prop_sets using `delete_pts.py`](manage_04_deleting_property_templates)
 
 ## Very brief wiki documentation guidelines
-See sinopia_maps wiki > [wiki_01_file_naming_style_guide](https://github.com/uwlib-cams/sinopia_maps/wiki/wiki_01_file_naming_style_guide)
+See webviews.wiki/[github-wiki-style-guide](https://github.com/uwlib-cams/webviews/wiki/github-wiki-style-guide)
