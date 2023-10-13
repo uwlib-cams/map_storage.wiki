@@ -7,12 +7,15 @@ This script:
 
 *Note: This script only deletes property templates from prop_set files. If you are trying to delete an RT completely, deleting RT serializations from sinopia_maps must be done manually. RTs can be deleted from Sinopia environments using [002_delete_loaded_RTs_resources.py](https://github.com/uwlib-cams/sinopia_maps/blob/main/py/002_delete_loaded_RTs_resources.py).*
 
-### Requirements
+### Dependencies
+*[Installing Python packages](https://packaging.python.org/en/latest/tutorials/installing-packages/) may require* `pip` *in place of* `pip3` *for some systems*  
 - [Python](https://www.python.org/downloads/) for Windows or WSL (recommend v3.8 or above)
 - [`lxml.etree`](https://lxml.de/installation.html#installation)
   - `$ pip3 install lxml`
+- Java
 
 ### Running the script
+*Running scripts with certain Python versions may require* `python` *in place of* `python3` *for some systems*  
 Run the script from the map_storage top-level folder
   ```
   $ python3 py/delete_pts.py
